@@ -4,7 +4,7 @@ Malvuln Intelligence Feed: https://intel.malvuln.com/
 Contact: malvuln13@gmail.com
 Media: x.com/malvuln 
 
-Threat: Backdoor.Win32.BotNet.dv
+Threat: Backdoor.Win32.BotNet.dv (ZeuS)
 Vulnerability: Cleartext Communications
 Description: Unencrypted raw TCP traffic between client (port 991) and backconnect server/bot (port 666), allowing on-path inspection of payloads.
 Family: ZeuS
